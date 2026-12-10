@@ -1,0 +1,8 @@
+1001;MARIA DA SILVA;12345678909;corrente
+1002;joão pereira souza;987.654.321-00;poupanca
+1003;  Ana Beatriz Lima ;11122233344;salario
+1004;CARLOS EDUARDO ROCHA;22233344455;corrente
+1005;fernanda costa;333.444.555-66;poupanca
+1006;Ricardo Alves;44455566677;salario
+1007;Luciana Martins;55566677;corrente
+1008;paulo henrique dias;66677788899;poupanca

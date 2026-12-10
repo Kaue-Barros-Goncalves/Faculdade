@@ -1,0 +1,8 @@
+1001-C;Maria Da Silva;12345678909
+1002-P;João Pereira Souza;98765432100
+1003-S;Ana Beatriz Lima;11122233344
+1004-C;Carlos Eduardo Rocha;22233344455
+1005-P;Fernanda Costa;33344455566
+1006-S;Ricardo Alves;44455566677
+1007-C;Luciana Martins;CPF inválido!
+1008-P;Paulo Henrique Dias;66677788899
